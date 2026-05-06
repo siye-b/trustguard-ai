@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TrustGuard AI
 
 TrustGuard AI is a local React + Vite frontend with a FastAPI backend for
@@ -29,3 +30,6 @@ Open <http://127.0.0.1:8000/docs>.
 The transaction simulator uses the official `network_as_code` Python SDK.
 For the free simulator, use your Nokia Network as Code application key and a
 simulator phone number such as `+3672123456`.
+=======
+# trustguard-ai
+>>>>>>> a2c464ac9ba5ed1816de905bf96bb4c80d357c7c
